@@ -2,6 +2,16 @@
 
 A 2D animated riverside city built with C++, OpenGL and GLUT as a Computer Graphics course project. The scene has moving traffic, sailing boats, drifting clouds, a day/night mode and a rain effect.
 
+## Screenshots
+
+### Day Mode
+
+![City scene in day mode](screenshots/day.png)
+
+### Night Mode
+
+![City scene in night mode](screenshots/night.png)
+
 ## Features
 
 - **Day and night modes:** sun and blue sky by day; moon, stars, lit windows, glowing lampposts and a darkened overlay by night
@@ -61,9 +71,13 @@ If the program reports a missing `freeglut.dll`, copy the DLL next to the execut
 ## Project Structure
 
 ```
-cgprojectanimation/
-├── main.cpp                  # All drawing, animation and input code
-└── cgprojectanimation.cbp    # Code::Blocks project file
+├── README.md
+├── screenshots/
+│   ├── day.png
+│   └── night.png
+└── cgprojectanimation/
+    ├── main.cpp                  # All drawing, animation and input code
+    └── cgprojectanimation.cbp    # Code::Blocks project file
 ```
 
 ## How It Works
