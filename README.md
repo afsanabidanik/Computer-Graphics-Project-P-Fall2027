@@ -6,11 +6,11 @@ A 2D animated riverside city built with C++, OpenGL and GLUT as a Computer Graph
 
 ### Day Mode
 
-![City scene in day mode](screenshots/day.png)
+![City scene in day mode](cgprojectanimation/ss/day.png)
 
 ### Night Mode
 
-![City scene in night mode](screenshots/night.png)
+![City scene in night mode](cgprojectanimation/ss/night.png)
 
 ## Features
 
